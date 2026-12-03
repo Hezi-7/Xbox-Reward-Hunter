@@ -1,5 +1,5 @@
 {
-  "last_scan_utc": "2026-12-02T19:50:34.051610+00:00",
+  "last_scan_utc": "2026-12-03T02:06:02.726995+00:00",
   "offers": [
     {
       "title": "Bing | Microsoft Rewards - Microsoft Learn",
@@ -1202,5 +1202,7 @@
       "note": "Check original publisher, eligibility, expiration, and redemption terms."
     }
   ],
-  "scan_warnings": []
+  "scan_warnings": [
+    "site:news.xbox.com Xbox rewards promotion: HTTPError: HTTP Error 429: Too Many Requests"
+  ]
 }
