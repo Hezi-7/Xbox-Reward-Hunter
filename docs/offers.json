@@ -1,11 +1,19 @@
 {
-  "last_scan_utc": "2026-12-15T01:24:12.530077+00:00",
+  "last_scan_utc": "2026-12-15T07:44:29.579419+00:00",
   "offers": [
     {
       "title": "Xbox Is Giving Away Free Gift Cards to Some Players; Check If You Received One - Beebom",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92bVF6bm9UM0RWcUw1RllLWEltdlVNeFhPODk4bkQ2U3o5WXZ1d19KZVFEVTE3VC1QeWg0b3lhWVB4a2VyZWRmX25jUUtLWVZRZXIyazF3S2Q2VTA2TG4zMnd2UUxKSnp6cDZQSnB2MlfSAXZBVV95cUxNUU5JNG5YLS0wX1RaVWNKRDQ0UkItMGdFREd0elYxUUxVVUh3U0hfcUlvTHBhMnRQM1hiMXgyeDZqVFVPcHJ6VTlLZnRmZVBCTVBxRE5KWmdjam1lNjBfWWFRdzBlY2Q4Mzc2S1BRanZDbTlLT3NR?oc=5",
       "source": "Beebom",
       "published": "2026-12-14T15:00:48+00:00",
+      "category": "Unverified lead",
+      "note": "Check original publisher, eligibility, expiration, and redemption terms."
+    },
+    {
+      "title": "Xbox appears to be sending gift cards to players for the holidays - TrueAchievements",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xYy1IbkpFREthdHZ6ODI1NjR5MWZHTmFEQjZCLUN2TXhGUnRQT2lQR0pmX3VJMlMxNi12NU1abENGZWJaeFExTVhrcTJqRmdfM2V1eERvb3A3Zkh1WlJlUWtvR3JVTGNLQlZxaVl5UHZ6Rk5TNDZZcW1hVnI?oc=5",
+      "source": "TrueAchievements",
+      "published": "2026-12-14T11:41:00+00:00",
       "category": "Unverified lead",
       "note": "Check original publisher, eligibility, expiration, and redemption terms."
     },
@@ -338,17 +346,17 @@
       "note": "Check original publisher, eligibility, expiration, and redemption terms."
     },
     {
-      "title": "5 Things to Know About the Xbox Credit Card - NerdWallet",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sZmU0Y1h6NDFkX1BKMFRJTjN2Sk9raFZBUmdUMHhCeFZpbTgwV1F6V25LekwycTk4Qkg1X1VqMURwX05Pc2o1eENuQXM3eG02VXFrUTRLY1BhOGdtcDNvUmUySk9LUQ?oc=5",
-      "source": "NerdWallet",
+      "title": "Xbox Begins Giving Away Free Gift Cards For Eligible Gears Of War: E-Day Buyers - Pure Xbox",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORkRBNkVCWXlLUE1UU25LYUhtUUtSbHJUWnlPOURIT045UmlHRXZaYjJYbE9qcl9rV1pidWxhN055N24zMHJRMl9OdFpkdjlROTh5Z1hxTmJGWlNrVDdsbFljcHZpd2dMSGJhcEpWcDNlYWRUMk9JWTZ0YXR2cVBSblZlTFluWUh1aGNNbHM4eUplbFBzdURIVzAtemF4RXRTMHVZVVZjV19fSWwweThQRTBvM0p2cjA?oc=5",
+      "source": "Pure Xbox",
       "published": "2026-10-13T07:00:00+00:00",
       "category": "Unverified lead",
       "note": "Check original publisher, eligibility, expiration, and redemption terms."
     },
     {
-      "title": "Xbox Begins Giving Away Free Gift Cards For Eligible Gears Of War: E-Day Buyers - Pure Xbox",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORkRBNkVCWXlLUE1UU25LYUhtUUtSbHJUWnlPOURIT045UmlHRXZaYjJYbE9qcl9rV1pidWxhN055N24zMHJRMl9OdFpkdjlROTh5Z1hxTmJGWlNrVDdsbFljcHZpd2dMSGJhcEpWcDNlYWRUMk9JWTZ0YXR2cVBSblZlTFluWUh1aGNNbHM4eUplbFBzdURIVzAtemF4RXRTMHVZVVZjV19fSWwweThQRTBvM0p2cjA?oc=5",
-      "source": "Pure Xbox",
+      "title": "5 Things to Know About the Xbox Credit Card - NerdWallet",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sZmU0Y1h6NDFkX1BKMFRJTjN2Sk9raFZBUmdUMHhCeFZpbTgwV1F6V25LekwycTk4Qkg1X1VqMURwX05Pc2o1eENuQXM3eG02VXFrUTRLY1BhOGdtcDNvUmUySk9LUQ?oc=5",
+      "source": "NerdWallet",
       "published": "2026-10-13T07:00:00+00:00",
       "category": "Unverified lead",
       "note": "Check original publisher, eligibility, expiration, and redemption terms."
@@ -546,9 +554,9 @@
       "note": "Check original publisher, eligibility, expiration, and redemption terms."
     },
     {
-      "title": "Microsoft Rewards \u00b7 Community - Microsoft Feedback Portal",
+      "title": "Microsoft Rewards \u00b7 Community - Microsoft",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUVlKSVA0RXBQb19iWFdqQzNxNjF6U01vR0lFd2tTZ1FTdmVJX2NWc213WThKcFk2OEY0UXdwSEZNR0d6SjJjWmMtMDh6Y1h5SGp0VUozdEVHc1FIOUp3WkRrcThhZmdYZFZMTV9SNWdwbG44R2loNThhTFBvSDVOQ0xKajEzMEFoa3A4T19od1lqUQ?oc=5",
-      "source": "Microsoft Feedback Portal",
+      "source": "Microsoft",
       "published": "2026-07-06T22:51:06+00:00",
       "category": "Unverified lead",
       "note": "Check original publisher, eligibility, expiration, and redemption terms."
@@ -906,17 +914,17 @@
       "note": "Check original publisher, eligibility, expiration, and redemption terms."
     },
     {
-      "title": "Xbox Rewards new Birthday Gift is great but basically homework - Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU3kySURlcEpJNWlmakh6UmZPaGdxRk50UG5jMjhqRGxlXzd5cndGM28xbmtBM0VsUUppV1NBZVE3UEk2Z2NpV29sbjVyX1ZlN3RGZENLNDZqQVdldzRIaUx6ZE1Nb3YyQS02RHk4VVdNRXJSeXI5YS1GVVUxaUFqeUJVaVpwZ2hvM1Z1dnBLRQ?oc=5",
-      "source": "Yahoo Tech",
+      "title": "Xbox Rewards new Birthday Gift is great but basically homework - Windows Central",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56U0JFTXE2MVlISjEta2NRMEZCSVFmS0E0bEhEZEFvTmVKU3Nvb0hFM3AzS0ZnOUFES0M3Z3FrVkt6dlRkREU0ajhzOXdsZnRsZEI0dUx3b0I0dXc3LXpfUTRqTUo0NUR0bkl5bERHVQ?oc=5",
+      "source": "Windows Central",
       "published": "2026-04-23T07:00:00+00:00",
       "category": "Unverified lead",
       "note": "Check original publisher, eligibility, expiration, and redemption terms."
     },
     {
-      "title": "Xbox Rewards new Birthday Gift is great but basically homework - Windows Central",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56U0JFTXE2MVlISjEta2NRMEZCSVFmS0E0bEhEZEFvTmVKU3Nvb0hFM3AzS0ZnOUFES0M3Z3FrVkt6dlRkREU0ajhzOXdsZnRsZEI0dUx3b0I0dXc3LXpfUTRqTUo0NUR0bkl5bERHVQ?oc=5",
-      "source": "Windows Central",
+      "title": "Xbox Rewards new Birthday Gift is great but basically homework - Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU3kySURlcEpJNWlmakh6UmZPaGdxRk50UG5jMjhqRGxlXzd5cndGM28xbmtBM0VsUUppV1NBZVE3UEk2Z2NpV29sbjVyX1ZlN3RGZENLNDZqQVdldzRIaUx6ZE1Nb3YyQS02RHk4VVdNRXJSeXI5YS1GVVUxaUFqeUJVaVpwZ2hvM1Z1dnBLRQ?oc=5",
+      "source": "Yahoo Tech",
       "published": "2026-04-23T07:00:00+00:00",
       "category": "Unverified lead",
       "note": "Check original publisher, eligibility, expiration, and redemption terms."
@@ -1170,6 +1178,14 @@
       "note": "Check original publisher, eligibility, expiration, and redemption terms."
     },
     {
+      "title": "Microsoft Rewards Just Got Way Worse - GameRant",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kU2FFRk5odTdYeW91Y0xFN3lTX0V4T1ozY3pXZVZvYm1UbC1tUVRPUUs4UDZuYWZVczZ4bkZKUmZyRXRoaVg1Sldfdm5wS2JaVU9pVWlwc21KNHd3NjIwZnNJNnItcVR6UkpIN2hwQ1FEQ01hNzI0RXR3?oc=5",
+      "source": "GameRant",
+      "published": "2026-02-18T08:00:00+00:00",
+      "category": "Unverified lead",
+      "note": "Check original publisher, eligibility, expiration, and redemption terms."
+    },
+    {
       "title": "Microsoft raises Rewards prices for Xbox gift cards in multiple regions - Windows Central",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZHNYVGJhZElyR0cxY3pxMjZvdml1WVBQUFRONWx2VWpBQzE2LVJONmppNDZId2UzR2hLRTJQWmxmRlRBR2dFLXVrbkk4UTdkcFZ0WG1JRmIwNWd4YjlUWDVjLUtCY3FTOUtwajhnME1fZjEwQ1lJejZBV2owT1pBQmRjajRRcmZRRlROamdEX1Rrc3FEUkxsaURIRlVVdXd1X2ZsbU5QQWNRMHpvVFp4Wk5GcjhQVUQtWW5BaTZYSUR2eDJqdVY3ZQ?oc=5",
       "source": "Windows Central",
@@ -1178,25 +1194,9 @@
       "note": "Check original publisher, eligibility, expiration, and redemption terms."
     },
     {
-      "title": "Microsoft quietly increases Rewards points price for Xbox gift cards - TrueAchievements",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWWpYNWxYaDZtaVJwVC0yaVBNZHphUmh2azZQaURDeWV0LXA3NTdsYl9IVXlhZmNrb2R0X3FQbzdPc1J0Zm1iUWw0ZFlabHBkd1Q4V0ZXekJydVpJaEJlV1F6MnpROXI5bGN1THVFM0pFVXh1SlozdmptWno4c2V4N3hpX0tzX1ExZHc?oc=5",
-      "source": "TrueAchievements",
-      "published": "2026-02-17T08:00:00+00:00",
-      "category": "Unverified lead",
-      "note": "Check original publisher, eligibility, expiration, and redemption terms."
-    },
-    {
       "title": "Microsoft Rewards Quietly Increases Its Prices For Xbox Gift Cards - Pure Xbox",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS2ctdThtUm9WbFY5cTNyUzR2SndvSkxaRUlYN3dYQl9DQXFIaEU5ZFBfSXFlOUplQ2VUU0hfTktYV0RXY2ItZHlKZXl0UlQ3WTNWenhkdHFjdEVHSGhLRlA5U2dPR0Rvdm8tbHZYNWxvYTI1WXFYY1Z0aU5FbzAzV2x4QkNhdFNuLS1Ma2hQTVZIeFVlUmlXT1ZVRXAyLW5hS1JTOWhwNA?oc=5",
       "source": "Pure Xbox",
-      "published": "2026-02-17T08:00:00+00:00",
-      "category": "Unverified lead",
-      "note": "Check original publisher, eligibility, expiration, and redemption terms."
-    },
-    {
-      "title": "Microsoft raises Rewards prices for Xbox gift cards in multiple regions - Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUNWU2Qzdk9aM1o2bWladmROUWtHQ2tRMVdrYlE0THdROWhfUm1zZ1NjMnNTVThPcFNrRnVQRUxNR3UybXJvalE1TlZ6dDdtQXk1MngxNWw1LWRVYXBZUm1OV25Yc0wxNTZaUXNiLVZGNDZKTmJZbUVYbVlCYVMwVmZONzdLTUpvdUp5akllYVpDa3lC?oc=5",
-      "source": "Yahoo Tech",
       "published": "2026-02-17T08:00:00+00:00",
       "category": "Unverified lead",
       "note": "Check original publisher, eligibility, expiration, and redemption terms."
