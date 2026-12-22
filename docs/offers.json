@@ -1,5 +1,5 @@
 {
-  "last_scan_utc": "2026-12-22T00:11:51.008773+00:00",
+  "last_scan_utc": "2026-12-22T13:41:04.371446+00:00",
   "offers": [
     {
       "title": "Bing Microsoft Rewards - Microsoft Q&A - Microsoft Learn",
@@ -42,18 +42,18 @@
       "note": "Check original publisher, eligibility, expiration, and redemption terms."
     },
     {
-      "title": "Xbox Is Giving Away Free Gift Cards to Some Players; Check If You Received One - Beebom",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92bVF6bm9UM0RWcUw1RllLWEltdlVNeFhPODk4bkQ2U3o5WXZ1d19KZVFEVTE3VC1QeWg0b3lhWVB4a2VyZWRmX25jUUtLWVZRZXIyazF3S2Q2VTA2TG4zMnd2UUxKSnp6cDZQSnB2MlfSAXZBVV95cUxNUU5JNG5YLS0wX1RaVWNKRDQ0UkItMGdFREd0elYxUUxVVUh3U0hfcUlvTHBhMnRQM1hiMXgyeDZqVFVPcHJ6VTlLZnRmZVBCTVBxRE5KWmdjam1lNjBfWWFRdzBlY2Q4Mzc2S1BRanZDbTlLT3NR?oc=5",
-      "source": "Beebom",
-      "published": "2026-12-14T15:00:48+00:00",
-      "category": "Unverified lead",
-      "note": "Check original publisher, eligibility, expiration, and redemption terms."
-    },
-    {
       "title": "Xbox appears to be sending gift cards to players for the holidays - TrueAchievements",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xYy1IbkpFREthdHZ6ODI1NjR5MWZHTmFEQjZCLUN2TXhGUnRQT2lQR0pmX3VJMlMxNi12NU1abENGZWJaeFExTVhrcTJqRmdfM2V1eERvb3A3Zkh1WlJlUWtvR3JVTGNLQlZxaVl5UHZ6Rk5TNDZZcW1hVnI?oc=5",
       "source": "TrueAchievements",
       "published": "2026-12-14T11:41:00+00:00",
+      "category": "Unverified lead",
+      "note": "Check original publisher, eligibility, expiration, and redemption terms."
+    },
+    {
+      "title": "Xbox Is Giving Away Free Gift Cards to Some Players; Check If You Received One - Beebom",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92bVF6bm9UM0RWcUw1RllLWEltdlVNeFhPODk4bkQ2U3o5WXZ1d19KZVFEVTE3VC1QeWg0b3lhWVB4a2VyZWRmX25jUUtLWVZRZXIyazF3S2Q2VTA2TG4zMnd2UUxKSnp6cDZQSnB2MlfSAXZBVV95cUxNUU5JNG5YLS0wX1RaVWNKRDQ0UkItMGdFREd0elYxUUxVVUh3U0hfcUlvTHBhMnRQM1hiMXgyeDZqVFVPcHJ6VTlLZnRmZVBCTVBxRE5KWmdjam1lNjBfWWFRdzBlY2Q4Mzc2S1BRanZDbTlLT3NR?oc=5",
+      "source": "Beebom",
+      "published": "2026-12-14T08:00:00+00:00",
       "category": "Unverified lead",
       "note": "Check original publisher, eligibility, expiration, and redemption terms."
     },
@@ -738,6 +738,14 @@
       "note": "Check original publisher, eligibility, expiration, and redemption terms."
     },
     {
+      "title": "Brand-New Open-World Co-Op Game Coming to Xbox Game Pass Day 1 - GameRant",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLXNBUGhBX00teHk4Y194eDBaVmJvTW5kNU16NlBNY1B4eGlCNDhEdjJRZk9mT09NTV9LUlN3bDF1OC1yWUFyNmVVNWxkUl8xZkFWczFRQWI1TjlGekRCWEJMaU5DaXh1bEtCbVBnUEd4ZHBYbjl3TmhWOFI4MlJ0MUVPVzNVeU1F?oc=5",
+      "source": "GameRant",
+      "published": "2026-08-19T07:00:00+00:00",
+      "category": "Unverified lead",
+      "note": "Check original publisher, eligibility, expiration, and redemption terms."
+    },
+    {
       "title": "My Xbox Gift Card redeemed through Microsoft Rewards but Robux for Xbox cannot be delivered to my Roblox Account which is linked - Microsoft Learn",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc2ZZOXgwTkZmSXR0Q1lCNFd2Wlduc2I1VnhINzJVSTFXSWNvclMyWktRZVNob0Eta2x2UWhVX0E3b1d6YmFtX2FGWXJUZmZGNE5FTWh2SmZyelJ0NE41Rll1Y3Q5MXgwVTVpS3RYa3hMMGl3ZXhQTU9mV3hoLVpQV1N6NExNU0t4Q2NRTk4yOWNDaWVmeFh2YWFHblY3SDhPNVlVY1pBZ1RYNVVTRnZv?oc=5",
       "source": "Microsoft Learn",
@@ -1188,14 +1196,6 @@
     {
       "title": "When will Xbox gift card option available for the Indonesia region through Microsoft Rewards? - Microsoft Learn",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ2l2LTdlQmVXaExqMU9qRTJvUEpncWZkRUozX2xYME40SnZBcThLUk12ZF9FVmFsOE5PMWVqMTJjMUFtdlpfbEdpMzRIX1c4RVV2NlFPQ1p6M2RXblphNWJfbUlGYkNlQjVlbHdUSGNYOHBRRW9tZWhsajNaek8wSk13bFdHczZDUkJpckVLZUNTWm1yMjhnVExXVkdrRmVtODFwbTNOYVdqNUJEamc?oc=5",
-      "source": "Microsoft Learn",
-      "published": "2026-05-01T07:00:00+00:00",
-      "category": "Unverified lead",
-      "note": "Check original publisher, eligibility, expiration, and redemption terms."
-    },
-    {
-      "title": "When will Xbox gift card option available for the Indonesia region through Microsoft Rewards? - Microsoft Learn",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSjdNVVhPNUgteE05ZFJHaEFpM1FVUEFYT05RQTRyVFlLZzN5Ql9GNVpmXzZHaWZ0QTRDMHhiWjJHcE94YTZ5VFl3MmZNallBRmE1TjBzU0FtLTg1V2ZjQkpYWVFXYXg4ektKbnFTNHBzenY1bVF4T3BZYUxJNGllb0RCVjc1LTdRbVBJM2xrbUV1WDJIS1NCMndvWi1xdUxlMzZOdHhTQlJwMXp3Wnc?oc=5",
       "source": "Microsoft Learn",
       "published": "2026-05-01T07:00:00+00:00",
       "category": "Unverified lead",
